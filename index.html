@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Landing Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">ShopOne</div>
+    <nav class="main-nav">
+      <a href="#product">Produto</a>
+      <a href="#detalhes">Detalhes</a>
+      <a href="#comprar">Comprar</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="product-panel" id="product">
+      <div class="gallery-card">
+        <div class="product-preview">
+          <img src="images/product-01.svg" alt="Imagem do produto - cor azul" class="preview-image" id="mainImage" />
+        </div>
+
+        <div class="thumbnail-row" role="listbox" aria-label="Galeria de imagens do produto">
+          <button type="button" class="thumbnail active" data-image="images/product-01.svg" aria-label="Ver imagem 1">
+            <img src="images/product-01.svg" alt="Miniatura 1" />
+          </button>
+          <button type="button" class="thumbnail" data-image="images/product-02.svg" aria-label="Ver imagem 2">
+            <img src="images/product-02.svg" alt="Miniatura 2" />
+          </button>
+          <button type="button" class="thumbnail" data-image="images/product-03.svg" aria-label="Ver imagem 3">
+            <img src="images/product-03.svg" alt="Miniatura 3" />
+          </button>
+          <button type="button" class="thumbnail" data-image="images/product-04.svg" aria-label="Ver imagem 4">
+            <img src="images/product-04.svg" alt="Miniatura 4" />
+          </button>
+        </div>
+      </div>
+
+      <div class="details-card">
+        <span class="label">Lançamento Exclusivo</span>
+        <h1 class="product-title">Fone Flow X</h1>
+        <p class="product-description">
+          Fone de ouvido sem fio com cancelamento de ruído, bateria de longa duração e design premium. Escolha a cor e o tamanho ideal para seu estilo.
+        </p>
+
+        <div class="price-row">
+          <span class="price">R$ 299,00</span>
+          <span class="price-note">ou 6x sem juros</span>
+        </div>
+
+        <div class="selectors">
+          <div class="selector-group">
+            <p>Cor</p>
+            <div class="color-options" role="radiogroup" aria-label="Opções de cor">
+              <button type="button" class="color-chip active" data-color="Azul" data-image="images/product-01.svg" style="--chip-color:#3c91e6;" aria-label="Cor azul">Azul</button>
+              <button type="button" class="color-chip" data-color="Preto" data-image="images/product-02.svg" style="--chip-color:#1f1f1f;" aria-label="Cor preta">Preto</button>
+              <button type="button" class="color-chip" data-color="Rosa" data-image="images/product-03.svg" style="--chip-color:#e56d99;" aria-label="Cor rosa">Rosa</button>
+              <button type="button" class="color-chip" data-color="Verde" data-image="images/product-04.svg" style="--chip-color:#2b8a49;" aria-label="Cor verde">Verde</button>
+            </div>
+          </div>
+
+          <div class="selector-group">
+            <p>Tamanho</p>
+            <div class="size-options" role="radiogroup" aria-label="Opções de tamanho">
+              <button type="button" class="size-chip active" data-size="P">P</button>
+              <button type="button" class="size-chip" data-size="M">M</button>
+              <button type="button" class="size-chip" data-size="G">G</button>
+              <button type="button" class="size-chip" data-size="GG">GG</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions" id="comprar">
+          <div class="quantity-control" aria-label="Contador de quantidade">
+            <button type="button" class="qty-btn" id="decreaseQty" aria-label="Diminuir quantidade">-</button>
+            <span id="quantity">1</span>
+            <button type="button" class="qty-btn" id="increaseQty" aria-label="Aumentar quantidade">+</button>
+          </div>
+
+          <button type="button" class="buy-button" id="addToCart">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="feedback" id="feedback" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="feature-grid" id="detalhes">
+      <article class="feature-card">
+        <h2>Design moderno</h2>
+        <p>Contornos suaves e acabamento premium pensados para conforto e estilo em todas as ocasiões.</p>
+      </article>
+      <article class="feature-card">
+        <h2>Tecnologia avançada</h2>
+        <p>Bluetooth 5.3, cancelamento de ruído e microfone integrado para chamadas nítidas.</p>
+      </article>
+      <article class="feature-card">
+        <h2>Bateria duradoura</h2>
+        <p>Até 30 horas de reprodução contínua e carregamento rápido para sua rotina.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
